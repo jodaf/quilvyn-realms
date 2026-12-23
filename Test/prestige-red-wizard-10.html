@@ -207,7 +207,7 @@ var attributes = {
       </tr><tr style="text-align:center">
         <td>Combat Expertise: Can suffer up to -5 attacks to gain an equal dodge bonus to Armor Class until the next action</td>
       </tr><tr style="text-align:center">
-        <td>Improved Unarmed Strike: Unarmed strikes provoke no AOO and can deal lethal damage</td>
+        <td>Improved Unarmed Strike: Unarmed strikes provoke no AOO and can inflict lethal damage</td>
       </tr></table>
 </td>
     </tr><tr style="text-align:center">
@@ -250,81 +250,81 @@ var attributes = {
   </tr><tr style="text-align:center">
     <td><b>Spells</b>:<br/>    <table id="Spells" style="width:100%">
     <tr style="text-align:left">
-      <td>Acid Fog (W6 Conj): R250' Creates a 20' radius fog that obscures vision, slows to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 15 rd</td>
+      <td>Acid Fog (W6 Conj): R250' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows movement to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Alter Self (W2 Tran): Transforms self into a choice of creature within 1 size category that has up to 5 HD for 150 min; possessions can remain or meld into the form</td>
     </tr><tr style="text-align:left">
       <td>Animate Dead (W4 Necr): Transforms touched corpses into up to 30 HD of obedient skeletons and zombies; no more than 4 HD of undead created by multiple castings can be controlled</td>
     </tr><tr style="text-align:left">
-      <td>Animate Rope (W1 Tran): R250' 125' rope obeys self for 15 rd; can entangle a target within 1' of it with a successful ranged touch attack (DC 20 Escape Artist ends, and DC 23 Strength breaks the rope)</td>
+      <td>Animate Rope (W1 Tran): R250' Causes a 125' rope to obey orders for 15 rd; it can entangle a target within 1' of it with a successful ranged touch attack (<b>save Reflex</b> DC 14 negates); a DC 20 Escape Artist escapes from entanglement, and a DC 23 Strength breaks the rope</td>
     </tr><tr style="text-align:left">
-      <td>Blacklight (W3 Evoc): R60' 20' radius around the target becomes enveloped in darkness (save Will negates) for 15 rd; the darkness is impervious to Darkvision, but self can see normally when inside the radius</td>
+      <td>Blacklight (W3 Evoc): R60' 20' radius around the target becomes enveloped in darkness (<b>save Will</b> DC 16 negates) for 15 rd; the darkness is impervious to Darkvision, but self can see normally when inside the radius</td>
     </tr><tr style="text-align:left">
-      <td>Blight (W5 Necr): Touched plant dies, or touched plant creature suffers 15d6 HP (save Fortitude half)</td>
+      <td>Blight (W5 Necr): Kills a touched plant or inflicts 15d6 HP on a touched plant creature (<b>save Fortitude</b> DC 18 half)</td>
     </tr><tr style="text-align:left">
-      <td>Blindness/Deafness (W2 Necr): R250' Target suffers a choice of permanent blindness or deafness (save Fortitude negates)</td>
+      <td>Blindness/Deafness (W2 Necr): R250' Inflicts on a living target a choice of permanent blindness or deafness (<b>save Fortitude</b> DC 15 negates)</td>
     </tr><tr style="text-align:left">
-      <td>Burning Hands (W1 Evoc): 15' cone inflicts 5d4 HP fire (save Reflex half)</td>
+      <td>Burning Hands (W1 Evoc): 15' cone inflicts 5d4 HP fire (<b>save Reflex</b> DC 14 half)</td>
     </tr><tr style="text-align:left">
-      <td>Cause Fear (W1 Necr): R60' Causes a target with up to 5 HD to become frightened and flee for 1d4 rd (save Will inflicts shaken for 1 rd)</td>
+      <td>Cause Fear (W1 Necr): R60' Causes a living target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 14 inflicts shaken for 1 rd)</td>
     </tr><tr style="text-align:left">
-      <td>Contagion (W4 Necr): Touched contracts a random disease (save Fortitude negates)</td>
+      <td>Contagion (W4 Necr): Infects the touched living creature with a random disease (<b>save Fortitude</b> DC 17 negates)</td>
     </tr><tr style="text-align:left">
       <td>Dancing Lights (W0 Evoc): R250' Creates a humanoid-shaped light, 4 torch lights, or 4 glowing spheres in a 10' radius that can be moved 100' each rd for 1 min</td>
     </tr><tr style="text-align:left">
-      <td>Delayed Blast Fireball (W7 Evoc): R1000' Inflicts 15d6 HP fire in a 20' radius (save Reflex half); can delay the effects up to 5 rd</td>
+      <td>Delayed Blast Fireball (W7 Evoc): R1000' 20' radius inflicts 15d6 HP fire (<b>save Reflex</b> DC 20 half); can delay the effects up to 5 rd</td>
     </tr><tr style="text-align:left">
-      <td>Demand (W8 Ench): Sends to a familiar target a 25-word message that contains a <i>Suggestion</i> (save Will (DC +1) negates); the target can send a 25-word reply</td>
+      <td>Demand (W8 Ench): Sends to a familiar target a 25-word message that contains a <i>Suggestion</i> (<b>save Will</b> DC 22 negates); the target can send a 25-word reply</td>
     </tr><tr style="text-align:left">
-      <td>Detect Magic (W0 Divi): 60' cone reveals the presence, power, and schools of magical auras for concentration up to 15 min</td>
+      <td>Detect Magic (W0 Divi): 60' cone reveals the presence and power of magical auras and allows making Spellcraft checks to determine their schools for concentration up to 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Detect Thoughts (W2 Divi): 60' cone reveals the presence of minds and their surface thoughts (save Will presence only) for concentration up to 15 min</td>
+      <td>Detect Thoughts (W2 Divi): 60' cone reveals the presence of minds and their surface thoughts (<b>save Will</b> DC 15 presence only) for concentration up to 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Dimension Door (W4 Conj): Teleports self, held objects (save Will negates), and 5 willing Medium creatures 1000'</td>
+      <td>Dimension Door (W4 Conj): Teleports self, held objects (<b>save Will</b> DC 17 negates), and 5 willing Medium creatures 1000'</td>
     </tr><tr style="text-align:left">
-      <td>Eagle's Splendor (W2 Tran): Gives touched +1d4+1 Charisma (save Will negates) for 15 hr</td>
+      <td>Eagle's Splendor (W2 Tran): Gives touched +1d4+1 Charisma (<b>save Will</b> DC 15 negates) for 15 hr</td>
     </tr><tr style="text-align:left">
-      <td>Enlarge Person (W1 Tran): R60' Target humanoid doubles in size (save Fortitude negates), gaining +2 Strength and suffering -2 Dexterity, -1 attacks, and a -1 size penalty to Armor Class, for 15 min</td>
+      <td>Enlarge Person (W1 Tran): R60' Causes the target humanoid to double in size (<b>save Fortitude</b> DC 14 negates), gaining 8x weight, +2 Strength, -2 Dexterity, -1 attacks, and a -1 size penalty to Armor Class, for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Fire Shield (W4 Evoc): Envelopes self in cold or hot flames that inflict 1d6+15 HP cold or fire on melee attackers (SR may negate) and either reduce heat or cold damage taken by half or negate it entirely with a successful allowed Reflex save, for 15 rd</td>
+      <td>Fire Shield (W4 Evoc): Envelopes self in cold or hot flames for 15 rd; they inflict 1d6+15 HP cold or fire on non-reach melee attackers (SR may negate) and either reduce heat or cold damage taken by half or negate it entirely with success on an allowed Reflex save</td>
     </tr><tr style="text-align:left">
-      <td>Flare (W0 Evoc): R60' Dazzles the target (save Fortitude negates) for 1 min</td>
+      <td>Flare (W0 Evoc): R60' Dazzles the target (<b>save Fortitude</b> DC 13 negates) for 1 min</td>
     </tr><tr style="text-align:left">
-      <td>Greater Magic Weapon (W3 Tran): R60' Enhances the target weapon or up to 50 projectiles in a container to make +3 attacks and inflict +3 HP (save Will negates) for 15 hr</td>
+      <td>Greater Magic Weapon (W3 Tran): R60' Enhances the target weapon or up to 50 projectiles in a container to make +3 attacks and inflict +3 HP (<b>save Will</b> DC 16 negates) for 15 hr</td>
     </tr><tr style="text-align:left">
-      <td>Greater Prying Eyes (W8 Divi): Creates 1d4+15 floating eyes (Armor Class 18, 1 hit point, +16 Hide, +15 Spot, Fly 30') with True Seeing that scout up to 1 mile and return to show observations within 15 hr</td>
+      <td>Greater Prying Eyes (W8 Divi): Creates 1d4+15 floating eyes (Armor Class 18, 1 hit point, +16 Hide, +15 Spot, 30' fly Speed) with 120' True Seeing that scout up to 1 mile and return to show observations within 15 hr</td>
     </tr><tr style="text-align:left">
-      <td>Hold Monster (W5 Ench): R250' Paralyzes the target (save Will (DC +1) negates; additional saves each rd end) for 15 rd</td>
+      <td>Hold Monster (W5 Ench): R250' Paralyzes the living target (<b>save Will</b> DC 19 negates; additional saves each rd end) for 15 rd</td>
     </tr><tr style="text-align:left">
-      <td>Ice Storm (W4 Evoc): R1000' Hail in a 20'-radius, 40'-high cylinder inflicts 3d6 HP bludgeoning and 2d6 HP cold for 1 rd, then -4 Listen and half Speed for 15 rd</td>
+      <td>Ice Storm (W4 Evoc): R1000' Hail in a 20'-radius, 40' high cylinder inflicts 3d6 HP bludgeoning and 2d6 HP cold for 1 rd, then -4 Listen and half Speed for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Identify (W1 Divi): Reveals the magic properties of a touched, non-artifact object</td>
     </tr><tr style="text-align:left">
       <td>Leomund's Tiny Hut (W3 Evoc): Creates a 20'-radius sphere, opaque from the outside, that provides shelter for 10 Medium creatures, resisting heat, cold, and weather, for 30 hr</td>
     </tr><tr style="text-align:left">
-      <td>Lesser Planar Binding (W5 Conj): Traps an extraplanar creature with up to 6 HD in a <i>Magic Circle</i> (save Will negates) until it performs a task (opposed Charisma allows refusal), or escapes via SR, dimensional travel, or a DC 20 Charisma check</td>
+      <td>Lesser Planar Binding (W5 Conj): Traps an extraplanar creature with up to 6 HD in a <i>Magic Circle</i> (<b>save Will</b> DC 18 negates) until it performs a task (opposed Charisma allows refusal), or escapes via SR, dimensional travel, or a DC 20 Charisma check</td>
     </tr><tr style="text-align:left">
       <td>Locate Object (W2 Divi): Reveals the direction of a visualized object or kind of object found within 1000' for 15 min; a sheet of lead blocks the spell</td>
     </tr><tr style="text-align:left">
       <td>Mage Hand (W0 Tran): R60' Allows self to use move actions to move an unattended object weighing up to 5 lb 15' per rd for concentration</td>
     </tr><tr style="text-align:left">
-      <td>Mass Bull's Strength (W6 Tran): R60' 15 targets in a 15' radius gain +4 Strength (save Will negates) for 15 min</td>
+      <td>Mass Bull's Strength (W6 Tran): R60' 15 targets in a 15' radius gain +4 Strength (<b>save Will</b> DC 19 negates) for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Mass Hold Person (W7 Ench): R250' Paralyzes humanoid targets in a 15' radius (save Will (DC +1) negates; additional saves each rd end) for 15 rd</td>
+      <td>Mass Hold Person (W7 Ench): R250' Paralyzes target humanoids in a 15' radius (<b>save Will</b> DC 21 negates; additional saves each rd end) for 15 rd</td>
     </tr><tr style="text-align:left">
-      <td>Mass Owl's Wisdom (W6 Tran): R60' 15 targets in a 15' radius gain +4 Wisdom (save Will negates) for 15 min</td>
+      <td>Mass Owl's Wisdom (W6 Tran): R60' 15 targets in a 15' radius gain +4 Wisdom (<b>save Will</b> DC 19 negates) for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Mass Suggestion (W6 Ench): R250' Causes 15 targets in a 15' radius to follow a reasonable suggestion (save Will (DC +1) negates) for up to 15 hr</td>
+      <td>Mass Suggestion (W6 Ench): R250' Causes 15 targets in a 15' radius to follow a reasonable suggestion (<b>save Will</b> DC 20 negates) for up to 15 hr</td>
     </tr><tr style="text-align:left">
       <td>Mordenkainen's Faithful Hound (W5 Conj): R60' Creates an invisible dog that barks at Small and larger intruders who enter a 30' radius, including those invisible or ethereal, and bites those who come with 5' (magical +10 attack once per rd inflicts 2d6+3 HP piercing) for 15 hr or until triggered + 15 rd</td>
     </tr><tr style="text-align:left">
-      <td>Mordenkainen's Magnificent Mansion (W7 Conj): R60' Allows self and designated creatures to enter an extradimensional dwelling with provisions for 180 for 30 hr</td>
+      <td>Mordenkainen's Magnificent Mansion (W7 Conj): R60' Allows self and designated creatures to enter an extradimensional dwelling with provisions for 180 people for 30 hr; the entrance becomes invisible once the door is closed from the inside</td>
     </tr><tr style="text-align:left">
       <td>Move Earth (W6 Tran): R1000' Excavates 150'x150'x10' of dirt every 10 min for up to 250 min</td>
     </tr><tr style="text-align:left">
-      <td>Obscuring Mist (W1 Conj): Creates a 20'-radius, 20'-high cylinder fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% chance on more distant attacks, for 15 min</td>
+      <td>Obscuring Mist (W1 Conj): Creates a 20'-radius, 20' high cylinder fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% chance on more distant attacks, for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Otiluke's Resilient Sphere (W4 Evoc): R60' Creates an impassible and immobile 15'-diameter sphere that surrounds the target (save Reflex negates) for 15 min</td>
+      <td>Otiluke's Resilient Sphere (W4 Evoc): R60' Creates an impassible and immobile 15'-diameter sphere that surrounds the target (<b>save Reflex</b> DC 17 negates) for 15 min</td>
     </tr><tr style="text-align:left">
       <td>Permanency (W5 Univ): Makes certain spells permanent, at a cost of 500-4,000 XP</td>
     </tr><tr style="text-align:left">
@@ -332,19 +332,19 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Prying Eyes (W5 Divi): Creates 1d4+15 floating eyes (Armor Class 18, 1 hit point, +16 Hide, +15 Spot, 30' fly Speed) that scout up to 1 mile and return to show observations within 15 hr</td>
     </tr><tr style="text-align:left">
-      <td>Ray Of Exhaustion (W3 Necr): R60' Ranged touch attack inflicts exhaustion (save Fortitude inflicts fatigued) for 15 min</td>
+      <td>Ray Of Exhaustion (W3 Necr): R60' Ranged touch attack inflicts exhaustion (<b>save Fortitude</b> DC 16 inflicts fatigued) for 15 min</td>
     </tr><tr style="text-align:left">
       <td>Secret Page (W3 Tran): Permanently alters the text on a touched page so that a password is required to read the original</td>
     </tr><tr style="text-align:left">
-      <td>Snilloc's Snowball Swarm (W2 Evoc): R250' 10' radius inflicts 5d6 HP cold (save Reflex half)</td>
+      <td>Snilloc's Snowball Swarm (W2 Evoc): R250' 10' radius inflicts 5d6 HP cold (<b>save Reflex</b> DC 15 half)</td>
     </tr><tr style="text-align:left">
       <td>Summon Monster I (W1 Conj): R60' Summons a 1st-level extraplanar creature that fights foes and obeys orders for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Summon Monster III (W3 Conj): R60' Summons 1 3rd-level, 1d3 2nd-level, or 1d4+1 1st-level creatures that fight foes and obey orders for 15 rd</td>
     </tr><tr style="text-align:left">
-      <td>Symbol Of Stunning (W7 Ench): Creates a rune that stuns creatures in a 60' radius for 1d6 rd when triggered (save Will (DC +1) negates) for 150 min</td>
+      <td>Symbol Of Stunning (W7 Ench): Creates a rune that stuns creatures in a 60' radius for 1d6 rd (<b>save Will</b> DC 21 negates) for 150 min after it is triggered</td>
     </tr><tr style="text-align:left">
-      <td>Water Breathing (W3 Tran): Allows touched creatures to breathe underwater (save Will negates) for a total of 30 hrs divided among them</td>
+      <td>Water Breathing (W3 Tran): Allows touched living creatures to breathe underwater (<b>save Will</b> DC 16 negates), dividing 30 hr of the ability among them</td>
     </tr><tr style="text-align:left">
       <td>Whispering Wind (W2 Tran): R15 miles Allows sending a whispered 25-word message or sound to a familiar 10' area</td>
     </tr></table>
@@ -427,7 +427,7 @@ var attributes = {
     </tr><tr style="text-align:center">
       <td>Deliver Touch Spells: Can use companion to deliver touch spells if in contact when the spell is cast</td>
     </tr><tr style="text-align:center">
-      <td>Empathic Link: Can communicate emotions with companion up to 1 mile</td>
+      <td>Empathic Link: Can communicate emotions with companion when within 1 mile</td>
     </tr><tr style="text-align:center">
       <td>Evasion (Companion): Successful Reflex saves by companion yield no damage instead of half, and failed Reflex saves yield half damage</td>
     </tr><tr style="text-align:center">
@@ -435,7 +435,7 @@ var attributes = {
     </tr><tr style="text-align:center">
       <td>Speak With Master: Can talk with companion in a shared, secret language</td>
     </tr><tr style="text-align:center">
-      <td>Summon Familiar: Can bond with a magical creature with expanded abilities; death of the creature inflicts a loss of 1000 experience points (save Fortitude DC 15 half), and a new familiar cannot be summoned for a year and a day</td>
+      <td>Summon Familiar: Can bond with a magical creature with expanded abilities; death of the creature inflicts a loss of 1000 experience points (<b>save Fortitude</b> DC 15 half), and a new familiar cannot be summoned for a year and a day</td>
     </tr></table>
 </td>
   </tr></table>
